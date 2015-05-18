@@ -1,4 +1,6 @@
 
+Every `Node` is a subclass of [emitter.Emitter](http://github.com/AjayMT/emitter).
+
 ## Events
 ### bind
 Emitted when a node binds to a port. This is **not** emitted asynchronously, it's emitted when `Node#bind` is called.
